@@ -132,7 +132,7 @@ html.dark {
   --primary: #1a2634;
   --accent: #7fb3e0;
   --background: #12181f;
-  --text: #e8e8e8;
+  --text: #ffffff;
   --card-bg: #1e2733;
 }
 html.dark nav a { color: #e8e8e8; }
