@@ -56,7 +56,7 @@ h2 {
   padding-bottom: 5px;
   margin-bottom: 15px;
 }
-#about {
+#about, #facts {
   background-color: var(--card-bg);
   padding: 25px;
   border-radius: 8px;
