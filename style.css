@@ -86,6 +86,7 @@ article h3 {
   padding: 25px;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
 }
 #contact a{
   color: #1f6fb2;
@@ -132,7 +133,7 @@ html.dark {
   --accent: #7fb3e0;
   --background: #12181f;
   --text: #e8e8e8;
-  --card-bg: #1e27ee;
+  --card-bg: #1e2733;
 }
 html.dark nav a { color: #e8e8e8; }
 html.dark #hero p, html.dark footer { color: #b0b6bd; }
@@ -141,5 +142,6 @@ html.dark nav a:hover { color: #a8c8e8; }
 html.dark body { background-color: #12181f; }
 html.dark #about,
 html.dark #projects,
+html.dark #facts,
 html.dark #contact { background-color: #1e2733; }
   
