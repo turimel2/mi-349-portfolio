@@ -169,4 +169,17 @@ html.dark #contact { background-color: var(--card-bg); }
 #case-studies article {
   margin-bottom: 0;
 }
+
+.skip-link: {
+position: absolute;
+left: -9999px;
+}
+
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  background: var(--card-bg);
+  padding: 10px;
+  z-index: 100;
+}
   
