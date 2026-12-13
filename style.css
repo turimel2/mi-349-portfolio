@@ -1,11 +1,14 @@
 /* AI PROMPT: "Using the existing style.css for my portfolio, add a responsive grid layout to the #projects section so that project articles display in a single column on mobile and expand to multiple columns on larger screens. Use mobile-first media queries with min-width. Do not modify my HTML files. Only add CSS rules to style.css. Keep the existing color palette and fonts." */
-body {
+html {
   --primary: #5b3fa8;
   --accent: #b5e7f8;
   --background: #f8f7fc;
   --text: #221d33;
 --card-bg: #ffffff;
---accent-deep: #4a7fb5
+--accent-deep: #4a7fb5;
+}
+
+body {
 font-family: Times New Roman, serif;
 background-color: var(--background);
 color: var(--text);
@@ -57,7 +60,7 @@ h2 {
   padding-bottom: 5px;
   margin-bottom: 15px;
 }
-#about, #facts {
+#about, #facts, #experience {
   background-color: var(--card-bg);
   padding: 25px;
   border-radius: 8px;
@@ -122,12 +125,6 @@ p {
   }
 }
 
-@media (min-width: 1000px) {
-  #projects {
-    grid-template-columns: repeat(3, 1fr);
-    justify-content: start;
-  }
-}
 
 html.dark {
   --primary: #b8a6f0;
@@ -140,9 +137,9 @@ html.dark nav a { color: #e8e8e8; }
 html.dark #hero p, html.dark footer { color: #b0b6bd; }
 html.dark article h3, html.dark #contact a { color: #7fb3e0; }
 html.dark nav a:hover { color: #a8c8e8; }
-html.dark body { background-color: #12181f; }
 html.dark #about,
 html.dark #projects,
 html.dark #facts,
-html.dark #contact { background-color: #1e2733; }
+html.dark #experience,
+html.dark #contact { background-color: var(--card-bg); }
   
