@@ -85,6 +85,16 @@ article {
 article h3 {
   color: #1f6fb2;
 }
+
+article ul {
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+article li {
+  margin-botom: 6px;
+}
+
 #contact {
   background-color: var(--card-bg);
   padding: 25px;
