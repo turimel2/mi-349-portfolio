@@ -138,6 +138,13 @@ p {
   }
 }
 
+@media (min-width: 1200px) {
+  #projects {
+    grid-template-columns: repeat(4, 1fr);
+    justify-content: start;
+  }
+}
+
 
 html.dark {
   --primary: #b8a6f0;
