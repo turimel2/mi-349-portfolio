@@ -76,13 +76,18 @@ h2 {
     display: grid;
     gap: 20px;
 }
-article {
+article article {
   background-color: var(--card-bg);
   border: 1px solid var(--accent);
   padding: 15px;
   border-radius: 6px;
   margin-bottom: 10px;
 }
+
+article article:last-child {
+margin-bottom: 0;
+}
+
 article h3 {
   color: #1f6fb2;
 }
