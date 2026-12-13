@@ -77,7 +77,8 @@ h2 {
     gap: 20px;
 }
 article {
-  background-color: var(--background);
+  background-color: var(--card-bg);
+  border: 1px solid var(--accent);
   padding: 15px;
   border-radius: 6px;
   margin-bottom: 10px;
@@ -92,7 +93,7 @@ article ul {
 }
 
 article li {
-  margin-botom: 6px;
+  margin-bottom: 6px;
 }
 
 #contact {
