@@ -1,10 +1,11 @@
 /* AI PROMPT: "Using the existing style.css for my portfolio, add a responsive grid layout to the #projects section so that project articles display in a single column on mobile and expand to multiple columns on larger screens. Use mobile-first media queries with min-width. Do not modify my HTML files. Only add CSS rules to style.css. Keep the existing color palette and fonts." */
 body {
-  --primary: #2c3e50;
-  --accent: #5b9bd5;
-  --background: #f8f9fa;
-  --text: #333333;
+  --primary: #5b3fa8;
+  --accent: #b5e7f8;
+  --background: #f8f7fc;
+  --text: #221d33;
 --card-bg: #ffffff;
+--accent-deep: #4a7fb5
 font-family: Times New Roman, serif;
 background-color: var(--background);
 color: var(--text);
@@ -50,7 +51,7 @@ nav a:hover {
   color: #595959;
 }
 h2 {
-  font-family: cursive;
+  font-family: Georgia, 'Times New Roman', serif;
   color: var(--primary);
   border-bottom: 2px solid var(--accent);
   padding-bottom: 5px;
@@ -129,11 +130,11 @@ p {
 }
 
 html.dark {
-  --primary: #1a2634;
-  --accent: #7fb3e0;
-  --background: #12181f;
-  --text: #ffffff;
-  --card-bg: #1e2733;
+  --primary: #b8a6f0;
+  --accent: #b5e7f8;
+  --background: #15121f;
+  --text: #ece8f5;
+  --card-bg: #211b30;
 }
 html.dark nav a { color: #e8e8e8; }
 html.dark #hero p, html.dark footer { color: #b0b6bd; }
